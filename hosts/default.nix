@@ -62,14 +62,14 @@
         ];
       }
 
-      # {
-      #   name = "akita";
-      #   system = "x86_64-linux";
-      #   graphical = false;
-      #   modules = [
-      #     sops-nix.nixosModules.sops
-      #   ];
-      # }
+      {
+        name = "akita";
+        system = "x86_64-linux";
+        graphical = false;
+        modules = [
+          sops-nix.nixosModules.sops
+        ];
+      }
 
       {
         name = "dva";

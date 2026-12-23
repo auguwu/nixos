@@ -29,16 +29,7 @@ in
 
     modules =
       [
-        # Configures the system's nixpkgs
-        {
-          nixpkgs.overlays = overlays;
-          nixpkgs.config = {
-            allowUnfree = true;
-            permittedInsecurePackages = [
-              "openssl-1.1.1w"
-            ];
-          };
-        }
+        (import ../modules/extensions/nixpkgs.nix {inherit overlays;})
 
         # Include the machine-specific configuration
         machineConfig

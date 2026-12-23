@@ -1,0 +1,13 @@
+[
+  "nix-idea",
+  "systems.fehn.intellijdirenv",
+  "mobi.hsz.idea.gitignore",
+  "com.github.loosheng.intellijvitessetheme",
+  "com.intellij.plugins.vscodekeymap",
+  "org.jetbrains.junie",
+  "org.jetbrains.plugins.docker.gateway",
+  "org.jetbrains.plugins.go-template",
+  "org.intellij.plugins.hcl",
+  "com.jetbrains.restClient",
+  "Jetbrains TeamCity Plugin"
+]

@@ -66,7 +66,18 @@
     qemu
   ];
 
-  services.flatpak.enable = true;
+  hardware.wooting.enable = true;
+
+  # Right now, I don't extensively use CLion at the moment, so this is fine.
+  # TODO(@auguwu/Noel): remove this once 2026.3 is released on nixpkgs
+  #
+  # Ref:
+  # - CVE-2026-111497; see https://github.com/NixOS/nixpkgs/issues/590447
+  # - CVE-2026-114938; see https://github.com/NixOS/nixpkgs/issues/590447
+  noel.nixpkgs.permittedInsecurePackages = [
+    "clion-with-plugins-2026.2.4.1"
+    "clion-2026.2.4.1"
+  ];
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions

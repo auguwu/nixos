@@ -1,0 +1,14 @@
+[
+  "com.mallowigi",
+  "com.chrisrm.idea.MaterialThemeUI",
+  "org.jetbrains.bazel",
+  "com.fapiko.jetbrains.plugins.better_direnv",
+  "com.anthropic.code.plugin",
+  "Docker",
+  "com.intellij.kubernetes",
+  "com.intellij.mcpServer",
+  "com.intellij.ml.llm",
+  "idea.plugin.protoeditor",
+  "com.intellij.swagger",
+  "com.wakatime.intellij.plugin"
+]
